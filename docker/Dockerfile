@@ -5,7 +5,7 @@
 # The build context is the repository root:
 #   ./gradlew build && docker build -f docker/Dockerfile -t github-maintenance-action .
 
-FROM viascom/jdk:25.0.4.1@sha256:97c68b1948f5a586e8a7a03b54598e77edf67811dc08d51fcea5971e0650cc35 AS builder
+FROM viascom/jdk:25.0.5.1@sha256:06293d98f08e83538d021511b5df23169c3d65385181b50474cd0ac9300c5683 AS builder
 ARG JAR_FILE=build/libs/github-maintenance-action.jar
 USER root
 WORKDIR /tmp/application
@@ -13,7 +13,7 @@ COPY $JAR_FILE application.jar
 COPY docker/build_application.sh ./
 RUN bash build_application.sh
 
-FROM viascom/ubuntu:26.04@sha256:126c749c6bb0e08ab3afc4b58e494b8e20f25ccbe803441c9cdd97696c055341 AS runtime
+FROM viascom/ubuntu:26.04@sha256:9b16e18bc4c2b38bf445e872ccb1253957b715eb9a72e58fdbd13704ffe2a700 AS runtime
 
 ARG APP_NAME=github-maintenance-action
 
