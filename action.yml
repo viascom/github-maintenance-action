@@ -77,4 +77,4 @@ outputs:
 runs:
   using: "docker"
   # The release workflow writes the digest of the release image here. A tag would let whoever can push to the registry change the code that runs.
-  image: "docker://ghcr.io/viascom/github-maintenance-action@sha256:75c7fcc14ce7d08adc421e2bc4bb81d276a6b874890dd8c5ae4095d75f6bd0a6"
+  image: "docker://ghcr.io/viascom/github-maintenance-action@sha256:4354364456756b06aa978505cf460bd6d57ff52752c31f9fd00d5e0028f419e0"
